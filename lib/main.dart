@@ -5,9 +5,9 @@ import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:smart_reader/components.dart';
 
-void toastMessage(BuildContext context, String message) {
-  ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
-}
+// void toastMessage(BuildContext context, String message) {
+//   ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+// }
 
 void main() {
   runApp(const MyApp());
